@@ -1,0 +1,12 @@
+{
+  "name": "exercicio-less",
+  "version": "1.0.0",
+  "description": "Exercício de LESS do curso",
+  "scripts": {
+    "less": "lessc less/main.less css/style.css --watch",
+    "build": "lessc less/main.less css/style.css"
+  },
+  "devDependencies": {
+    "less": "^4.2.0"
+  }
+}
